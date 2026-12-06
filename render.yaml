@@ -5,9 +5,9 @@ services:
     name: secretsanta
     runtime: node
     # Achtung: Auf dem Free-Plan blockiert Render ausgehende SMTP-Verbindungen
-    # (Ports 25, 465, 587). Für Gmail/GMX/Web.de den Plan "starter" wählen –
-    # oder einen Mailanbieter nutzen, der Port 2525 anbietet (z. B. Brevo, Mailgun).
-    plan: free
+    # (Ports 25, 465, 587). Für Gmail/GMX/Web.de daher einen kostenpflichtigen Plan
+    # wählen – oder einen Mailanbieter nutzen, der Port 2525 anbietet (z. B. Brevo, Mailgun).
+    plan: pro
     region: frankfurt
     branch: main
     autoDeploy: true
