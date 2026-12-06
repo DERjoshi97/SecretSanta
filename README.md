@@ -77,7 +77,7 @@ Jeder Push auf `main` löst automatisch ein neues Deployment aus.
 Hinweise zum **Free-Plan**:
 
 - Render blockiert dort ausgehende SMTP-Verbindungen (Ports 25, 465 und 587). Mit Gmail, GMX
-  oder Web.de werden also keine Mails verschickt. Abhilfe: in `render.yaml` `plan: starter`
+  oder Web.de werden also keine Mails verschickt. Abhilfe: in `render.yaml` `plan: pro`
   setzen (kostenpflichtig) oder einen Mailanbieter mit Port 2525 nutzen (z. B. Brevo, Mailgun).
 - Nach 15 Minuten ohne Aufruf schläft die App ein. Der nächste Aufruf dauert dann etwa eine
   Minute. Bestätigungslinks funktionieren trotzdem, weil `SESSION_SECRET` fest gesetzt ist.
